@@ -1,0 +1,23 @@
+// q = pertanyaan, a = jawaban yang diterima (tanpa spasi), info = penjelasan lucu
+export const soalCak = [
+  { q: 'Kenapa pocong kalau jalan melompat-lompat?', a: ['diikat', 'terikat', 'kakinyaterikat', 'kakinyadiikat'], info: 'Karena kakinya terikat, bukan karena senam.' },
+  { q: 'Apa bedanya jam dinding dengan jam tangan?', a: ['tempatnya', 'letaknya'], info: 'Yang satu menempel di dinding, yang satu di tangan.' },
+  { q: 'Kalau telur dijatuhkan dari lantai lima, apa yang terjadi?', a: ['pecah', 'hancur'], info: 'Kalau tidak pecah, berarti itu telur sakti.' },
+  { q: 'Apa yang selalu ada di depan kita tapi tidak bisa dilihat?', a: ['masadepan', 'depan'], info: 'Makanya jangan terlalu sering menoleh ke belakang.' },
+  { q: 'Apa yang paling cepat di dunia?', a: ['pikiran', 'pikiranmu'], info: 'Sedetik bisa sampai ke mana-mana, termasuk ke mantan.' },
+  { q: 'Buah apa yang bisa bikin orang menangis?', a: ['bawang', 'bawangmerah'], info: 'Memang bukan buah, tapi tetap bikin nangis.' },
+  { q: 'Apa yang tidak punya sayap tapi bisa terbang?', a: ['waktu'], info: 'Tahu-tahu sudah akhir bulan.' },
+  { q: 'Benda apa yang punya mata tapi tidak bisa melihat?', a: ['jarum', 'kentang', 'badai'], info: 'Jarum, kentang, sampai badai, semuanya punya mata tapi tidak melihat.' },
+  { q: 'Apa yang kalau dibagi malah makin banyak?', a: ['bahagia', 'kebahagiaan', 'senyum'], info: 'Kebahagiaan itu murah, tapi sering lupa dibagi.' },
+  { q: 'Kenapa sepeda tidak bisa berdiri sendiri?', a: ['standar', 'standarnya'], info: 'Karena standarnya belum dipasang.' },
+  { q: 'Kenapa kulkas tidak pernah panik?', a: ['dingin', 'kepaladingin'], info: 'Kepalanya selalu dingin.' },
+  { q: 'Kenapa kalender sering stres?', a: ['dihitung', 'harinya', 'harinyadihitung'], info: 'Hari-harinya dihitung terus.' },
+  { q: 'Kenapa tukang tambal ban hampir tidak pernah menganggur?', a: ['bocor', 'adayangbocor'], info: 'Selalu ada saja yang bocor.' },
+  { q: 'Apa yang bisa kamu patahkan tanpa menyentuhnya?', a: ['janji'], info: 'Janji gampang patah, apalagi kalau dibuat saat lapar.' },
+  { q: 'Kenapa pensil sering marah-marah?', a: ['diraut', 'runcing', 'dirautterus'], info: 'Karena dirautnya terus-terusan.' },
+  { q: 'Kenapa HP sering gelisah?', a: ['baterai', 'lowbat', 'dicharge'], info: 'Takut lowbat di saat penting.' },
+  { q: 'Kenapa dompet akhir bulan sering murung?', a: ['kosong', 'isinyahabis', 'tipis'], info: 'Isinya tinggal harapan.' },
+  { q: 'Apa yang naik saat hujan turun?', a: ['payung'], info: 'Dibuka, lalu naik ke atas kepala.' },
+  { q: 'Kenapa ayam jago bangun paling pagi?', a: ['alarm', 'jamweker'], info: 'Dia alarm alami yang tidak bisa di-snooze.' },
+  { q: 'Kalau kamu tidur di lantai lalu jatuh, jatuhnya dari mana?', a: ['mimpi'], info: 'Lantai tidak bisa dijatuhi, jadi paling jatuh dari mimpi.' },
+]

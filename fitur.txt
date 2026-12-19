@@ -1,0 +1,253 @@
+-          | biodata          | (tanpa desk)
+-          | editimg          | (tanpa desk)
+-          | impostor         | (tanpa desk)
+database   | bank             | Simpan poin aman dari taruhan (.bank, .bank setor 50, .bank tarik 20, atau "semua")
+database   | daily            | Klaim poin harian (20-50 poin)
+database   | kerja            | Cari poin dengan bekerja (bisa tiap 1 jam)
+database   | pangkat          | Daftar pangkat dan syarat level
+database   | profil           | Profil lengkap: koin, XP, level, peringkat (.profil, atau tag/reply/nomor orang lain)
+database   | profile          | Sama seperti .profil
+database   | top              | Peringkat poin tertinggi
+database   | transfer         | Kirim poin (.transfer 628xxx 50, atau tag/reply orang lalu .transfer 50)
+fun        | addwaifu         | Tambah foto ke koleksi pribadimu: reply foto dengan .addwaifu <nama karakter>
+fun        | ai               | Asisten AI umum (.ai pertanyaan). Juga .ai grok, .ai hoshino, .ai cek, dan .ai model (owner)
+fun        | alay             | Ubah teks jadi gaya alay (.alay aku sayang kamu)
+fun        | apakah           | Tanya ya/tidak (.apakah aku bakal sukses?)
+fun        | artinama         | Arti nama karangan (.artinama Riz), hanya hiburan
+fun        | bagaimana        | Tanya bagaimana (.bagaimana cara jadi kaya?)
+fun        | berapa           | Tanya berapa (.berapa kali aku makan hari ini?)
+fun        | bolehkah         | Tanya boleh atau tidak (.bolehkah aku tidur siang?)
+fun        | cekiq            | Cek "IQ" lucu, berubah tiap hari (.cekiq Riz), hanya hiburan
+fun        | cekotaku         | Cek tingkat keotakuan, berubah tiap hari (.cekotaku atau .cekotaku Riz)
+fun        | chat             | Sama seperti .hoshino
+fun        | dare             | Tantangan dare acak
+fun        | delwaifu         | Hapus gambar dari koleksimu (.delwaifu hoshino 2, atau .delwaifu hoshino semua)
+fun        | dimana           | Tanya dimana (.dimana volume manga-ku?)
+fun        | fakta            | Fakta unik acak
+fun        | gimana           | Sama seperti .bagaimana
+fun        | gombal           | Gombalan receh
+fun        | grok             | Tanya Grok (xAI), balas pesannya untuk melanjutkan
+fun        | hoshino          | Ngobrol dengan Hoshino (AI), balas pesannya untuk melanjutkan (.hoshino halo)
+fun        | jadian           | Jodohkan 2 anggota grup secara acak
+fun        | jepang           | Kamus frasa Jepang mini (.jepang terima kasih, .jepang acak, .jepang angka)
+fun        | jodoh            | Kecocokan dua nama (.jodoh Riz suka Dia)
+fun        | jurus            | Buat nama jurus pamungkas acak (.jurus atau .jurus Riz)
+fun        | kana             | Ubah romaji jadi hiragana dan katakana (.kana hoshino)
+fun        | kapan            | Tanya kapan (.kapan aku nonton anime baru?)
+fun        | karaktermu       | Karakter anime yang paling mirip denganmu (.karaktermu atau .karaktermu Riz)
+fun        | kenapa           | Tanya kenapa (.kenapa langit biru?)
+fun        | kerang           | Kerang ajaib (.kerang apakah gw pintar?)
+fun        | khodam           | Cek khodam lucu dari nama (.khodam Riz), hanya hiburan
+fun        | neko             | Gambar neko acak
+fun        | pantun           | Pantun acak
+fun        | pilih            | Pilihkan satu (.pilih makan | tidur | main)
+fun        | pujian           | Kirim pujian untuk seseorang (.pujian @orang, atau tanpa target untuk dirimu)
+fun        | quotes           | Kata-kata penyemangat
+fun        | ramalan          | Ramalan harian (.ramalan atau .ramalan Riz), hanya hiburan
+fun        | rangkum          | Rangkum teks panjang jadi poin singkat dengan AI (balas pesan dengan .rangkum)
+fun        | rate             | Beri nilai apa saja (.rate kopi)
+fun        | receh            | Lelucon receh acak
+fun        | rekomendasi      | Rekomendasi anime acak (.rekomendasi, atau .rekomendasi komedi)
+fun        | seberapa         | Ukur seberapa (.seberapa pintar aku?)
+fun        | siapa            | Pilih anggota grup secara acak (.siapa yang paling ganteng?)
+fun        | terjemah         | Terjemahkan teks dengan AI (.terjemah inggris selamat pagi, atau balas pesan)
+fun        | truth            | Pertanyaan truth acak
+fun        | ultah            | Simpan ulang tahunmu, bot mengucapkan selamat otomatis (.ultah set 17-08, .ultah list)
+fun        | waifu            | Koleksi waifu per karakter (.waifu untuk daftar, .waifu hoshino untuk melihat, .waifu hoshino 2)
+game       | balapketik       | Lomba ketik kalimat paling cepat, 1-10 ronde (.balapketik 5). Tercepat +5 poin, juara +20
+game       | bj               | Sama seperti .blackjack
+game       | blackjack        | Blackjack lawan dealer bot (.blackjack 20), taruhan 1-100 poin, balas hit atau stand
+game       | c4               | Connect Four dua pemain (.c4 untuk buat/gabung, .c4 stop). Menang +25 poin
+game       | caklontong       | Tebak-tebakan lucu dengan jawaban nyeleneh, hadiah 20 poin, waktu 60 detik
+game       | catur            | Main catur lawan teman di grup (.catur @teman, lalu ketik langkah seperti e2e4 atau Nf3)
+game       | cerdas           | Cerdas cermat rame-rame, 1-10 ronde (.cerdas 5). Tercepat +5 poin, juara +20
+game       | dadu             | Lempar dadu
+game       | daur             | Jual salinan karakter berlebih jadi poin (.daur semua, .daur naruto 2)
+game       | diskusiselesai   | Akhiri diskusi impostor dan mulai vote (host)
+game       | duel             | Duel karakter partner melawan temanmu (.duel @orang 50, lalu .duel terima)
+game       | family100        | Tebak banyak jawaban bareng-bareng, 5 poin per jawaban, waktu 90 detik
+game       | gacha            | Gacha poin 30 poin/putaran, bisa 1-10 sekaligus (.gacha 10). Hadiah sampai 500 poin atau VIP
+game       | kadokarakter     | Hadiahkan salinan ganda ke teman (.kadokarakter naruto @budi)
+game       | karakter         | Detail satu karakter: peran, bonus, misi (.karakter hoshino)
+game       | karakterku       | Lihat koleksi karakter dari .summon
+game       | koin             | Lempar koin (.koin kepala 10), taruhan 1-100
+game       | math             | Soal hitungan cepat, hadiah 10 poin, waktu 60 detik
+game       | mathcepat        | Adu cepat hitung 5 ronde (.mathcepat mudah/sedang/sulit, .mathcepat stop)
+game       | misi             | Kirim karakter bertugas untuk dapat poin (.misi kirim hoshino 8, .misi ambil)
+game       | nyerah           | Naon nyerah ah, te rame
+game       | partner          | Pasang karakter sebagai partner untuk bonus pasif (.partner hoshino, .partner lepas)
+game       | pet              | Hewan peliharaan virtual bertema anime (.pet adopsi mochi, .pet makan, .pet main, .pet hadiah)
+game       | puzzlecatur      | Puzzle catur ala Lichess: temukan langkah terbaik, hadiah poin
+game       | raid             | Panggil boss bersama di grup, lalu keroyok dengan .serang (5 menit, hadiah dibagi sesuai damage)
+game       | roll             | Lempar dadu RPG (.roll 2d6+3, .roll d20 adv, .roll 4d6 1d20)
+game       | roulette         | Roulette (.roulette 20 merah), pilih warna/ganjil/genap/kecil/besar atau angka 0-36
+game       | sambungkata      | Game grup: sambung kata berawalan huruf terakhir kata sebelumnya, +3 poin per kata
+game       | sapaan           | Balasan otomatis: selamat pagi/ohayou/good morning (sticker) (salam dimatikan)
+game       | serang           | Serang boss yang dipanggil dengan .raid (jeda 8 detik, makin tinggi level makin kuat)
+game       | slot             | Taruhan poin (.slot 10), taruhan 1-100
+game       | spin             | Putar botol untuk memilih satu anggota grup, lalu dia memilih truth atau dare
+game       | suit             | Suit lawan bot (.suit batu), menang +5 poin
+game       | summon           | Gacha karakter anime 50 poin (.summon, .summon 10), pity di tarikan ke-50
+game       | susunkata        | Susun huruf acak jadi kata bertema anime, hadiah 15 poin, waktu 60 detik
+game       | tebak            | Tebak-tebakan, hadiah 10 poin, waktu 60 detik
+game       | tebakan          | Tebak acak: emoji bendera atau game
+game       | tebakangka       | Tebak angka 1-100, hadiah 15 poin, waktu 60 detik
+game       | tebakanime       | Tebak judul anime dari susunan emoji, hadiah 15 poin, waktu 60 detik
+game       | tebakbendera     | Tebak negara dari gambar bendera (.tebakbendera). Benar +15 poin
+game       | tebakemoji       | Tebak nama negara dari emoji benderanya, hadiah 15 poin, waktu 60 detik
+game       | tebakgambar      | Tebak maksud gambar (.tebakgambar)
+game       | tebakgame        | Tebak nama game dari emoji dan ciri-cirinya, hadiah 15 poin, waktu 60 detik
+game       | tebakkode        | Tebak kode rahasia 4 angka berbeda (bulls and cows), 10 kesempatan bersama-sama
+game       | tebakpikiran     | Bot menebak angka 1-31 yang kamu pikirkan lewat 5 kartu ya/tidak
+game       | tembak           | Tembak cepat di grup: setelah aba-aba, yang pertama ketik "dor" dapat +10 poin
+game       | tg               | Alias tebakgambar
+game       | topcatur         | Peringkat Elo pemain catur (.topcatur)
+game       | topkoleksi       | Peringkat koleksi karakter
+game       | trivia           | Trivia anime pilihan ganda A-D, hadiah 10 poin, waktu 30 detik
+game       | ttt              | Tic Tac Toe dua pemain (.ttt untuk buat/gabung, .ttt stop). Menang +20 poin
+game       | turnamencatur    | Turnamen catur sistem gugur di grup (.turnamencatur buat, daftar, mulai, bagan)
+game       | ulartangga       | Ular tangga 2-6 pemain di grup (.ulartangga buat, gabung, mulai, lalu ketik lempar)
+game       | vote             | Pilih siapa impostor (.vote 2), boleh lewat PM ke bot supaya rahasia
+game       | wordle           | Tebak kata 5 huruf dalam 6 kesempatan (.wordle untuk mulai, .wordle kata untuk menebak), +25 poin
+group      | antilink         | Hapus pesan berisi link dari non-admin (.antilink on / off)
+group      | antispam         | Peringatkan dan keluarkan pengirim pesan beruntun (.antispam on / off)
+group      | demote           | Turunkan dari admin (.demote @orang)
+group      | goodbye          | Pamit saat anggota keluar grup (.goodbye on / off)
+group      | grup             | Tutup/buka chat grup (.grup tutup / buka)
+group      | hidetag          | Kirim pesan yang menyebut semua anggota tanpa terlihat (.hidetag pesan)
+group      | infogrup         | Info grup ini
+group      | kick             | Keluarkan anggota (.kick @orang, atau reply pesannya)
+group      | linkgrup         | Ambil link undangan grup (admin)
+group      | polling          | Buat polling di grup (.polling Makan apa? | bakso | soto), vote dengan .polling 1
+group      | promote          | Jadikan admin (.promote @orang)
+group      | setgoodbye       | Ubah teks goodbye (.setgoodbye Dadah {user}), penanda: {user} {grup} {jumlah}
+group      | setwelcome       | Ubah teks welcome (.setwelcome Halo {user} di {grup}!), penanda: {user} {grup} {jumlah}
+group      | tagall           | Tag semua anggota (.tagall pesan opsional)
+group      | undian           | Undian berhadiah poin (.undian 100 3), yang mau ikut ketik .undian ikut
+group      | welcome          | Sambut anggota baru yang masuk grup (.welcome on / off)
+info       | aimenu           | Menu 🤖 AI & ASISTEN
+info       | allmenu          | Menampilkan semua fitur bot
+info       | cuaca            | Cuaca dan prakiraan 3 hari (.cuaca Jakarta)
+info       | ekonomimenu      | Menu 💰 EKONOMI
+info       | funmenu          | Menu 🎉 FUN
+info       | funmenulama      | Daftar fitur seru-seruan
+info       | gamemenu         | Daftar semua game
+info       | gempa            | Info gempa terkini dari BMKG (.gempa)
+info       | help             | Detail perintah
+info       | jadwalsholat     | Jadwal sholat hari ini (.jadwalsholat Jakarta)
+info       | kategori         | Daftar menu per kategori
+info       | kurs             | Kurs mata uang (.kurs 100 usd idr)
+info       | menu             | Menampilkan menu utama bot
+info       | menuai           | Menu 🤖 AI & ASISTEN
+info       | menuanime        | Menu 🎌 ANIME & JEPANG
+info       | menuekonomi      | Menu 💰 EKONOMI
+info       | menufun          | Menu 🎉 FUN
+info       | menugame         | Menu 🎮 GAME
+info       | menugrup         | Menu 👥 GRUP
+info       | menuinfo         | Menu 📌 INFO
+info       | menulain         | Perintah yang belum punya menu sendiri
+info       | menumedia        | Menu 📥 DOWNLOAD & MEDIA
+info       | menurpg          | Menu 🎒 RPG & PETUALANG
+info       | menutools        | Menu 🛠️ ALAT
+info       | menuvip          | Menu 👑 VIP SHOP
+info       | myid             | Lihat ID-mu yang dikenali bot (untuk .addowner)
+info       | owner            | Kirim kontak owner bot
+info       | ping             | Cek bot aktif
+info       | status           | Status bot
+info       | wiki             | Ringkasan Wikipedia Indonesia (.wiki Candi Borobudur)
+media      | brat             | Stiker teks gaya brat (.brat halo semuanya)
+media      | hd               | Sama seperti .remini
+media      | kompres          | Kecilkan ukuran video atau gambar (reply atau kirim dengan caption .kompres)
+media      | pinterest        | Cari gambar Pinterest (.pinterest kucing lucu), kirim 3 gambar
+media      | pixiv            | Cari gambar di Pixiv, hanya yang aman (.pixiv landscape atau .pixiv 149562235)
+media      | potong           | Potong video/audio (.potong 0:10 0:25), reply medianya, maks 60 detik
+media      | remini           | Perjelas gambar buram: diperbesar 2x, dikurangi noise, dipertajam (bukan AI)
+media      | s                | Buat stiker dari gambar atau video pendek (kirim atau reply)
+media      | saudio           | Ubah video menjadi Sound Sticker WhatsApp
+media      | smeme            | Stiker meme dari gambar/stiker (.smeme teks atas | teks bawah), reply gambar
+media      | speed            | Ubah kecepatan audio (reply audio/voice note dengan .speed 1.5), rentang 0.5-2
+media      | sticker          | Sama seperti .s
+media      | tiktok           | Unduh video TikTok (.tiktok linknya)
+media      | toimg            | Ubah stiker jadi gambar (reply stiker dengan .toimg), stiker biasa
+media      | tomp3            | Ubah video atau voice note jadi MP3 (reply medianya)
+media      | tovn             | Ubah audio/MP3 jadi voice note (reply audionya)
+media      | ubahsuara        | Ubah suara (reply voice note/audio/video): chipmunk, berat, robot, nightcore, echo, bass, telepon, balik
+media      | vc               | Sama seperti .ubahsuara
+media      | ytmp3            | Unduh audio YouTube (.ytmp3 linknya), maks 15 menit
+media      | ytmp4            | Unduh video YouTube (.ytmp4 linknya), maks 10 menit, kualitas 480p
+owner      | addowner         | Tambah owner (.addowner 628xxx, tag/reply orangnya, atau ID dari .myid)
+owner      | addplugin        | Pasang fitur baru dari kode lewat WhatsApp (khusus owner utama)
+owner      | adduang          | Tambah/kurangi poin (.adduang 500, .adduang 628xxx 500, atau tag/reply lalu .adduang 500)
+owner      | addvip           | Beri VIP (.addvip 7, .addvip 628xxx 7, atau tag/reply lalu .addvip 7)
+owner      | addxp            | Tambah/kurangi XP (.addxp 100, .addxp 628xxx 100, atau tag/reply lalu .addxp 100)
+owner      | anticall         | Tolak otomatis panggilan ke bot (.anticall on / blokir / off, .anticall tes on untuk mencoba dari HP owner)
+owner      | audiomenu        | Atur audio yang diputar setelah .menu dan .allmenu (reply audio/video dengan .audiomenu)
+owner      | backup           | Kirim salinan db.json ke PM owner
+owner      | ban              | Larang seseorang memakai bot (.ban @orang, .ban hapus @orang, .ban list)
+owner      | bc               | Broadcast ke semua pengguna atau grup (.bc pesan, lalu .bc ya)
+owner      | colong           | Ambil status WhatsApp yang diterima bot (.colong untuk daftar, .colong 1, .colong 628xxx, atau tag orangnya)
+owner      | debugreaksi      | Sementara: catat format pesan reaksi (hapus setelah selesai)
+owner      | delowner         | Hapus owner tambahan (.delowner 628xxx)
+owner      | delplugin        | Hapus plugin (.delplugin nama)
+owner      | delvip           | Cabut VIP (.delvip 628xxx, atau tag/reply orangnya)
+owner      | lapor            | Atur laporan error otomatis ke owner (.lapor on, .lapor off, .lapor tes)
+owner      | listowner        | Daftar owner bot
+owner      | listplugin       | Daftar plugin yang terpasang
+owner      | mode             | Ganti mode bot (.mode public / private / group)
+owner      | reload           | Muat ulang semua fitur tanpa restart bot
+owner      | setmenufoto      | Ganti foto di atas .menu (kirim foto dengan caption .setmenufoto, atau reply foto)
+owner      | setnama          | Ganti nama bot (.setnama Hoshino)
+owner      | setpagi          | Tambah sticker selamat pagi: balas sticker dengan .setpagi (.setpagi list / reset)
+owner      | statistik        | Statistik bot: perintah paling sering dipakai, uptime, error hari ini (.statistik reset untuk mengosongkan)
+owner      | unban            | Sama seperti .ban hapus
+rpg        | adventure        | Menjelajah dapat poin dan item. Jeda 15 menit (VIP 8 menit), makin tinggi level makin untung
+rpg        | gachaitem        | Gacha item 60 poin/putaran, bisa 1-10 sekaligus (.gachaitem 10)
+rpg        | gacharod         | Gacha joran 150 poin/putaran, bisa 1-10 sekaligus (.gacharod 10)
+rpg        | inventori        | Sama seperti .tas
+rpg        | jual             | Jual item (.jual kristal 2, .jual kristal semua, .jual semua)
+rpg        | mancing          | Memancing dapat poin. Joran bagus = lebih beruntung. Jeda 5 menit (VIP 3 menit, hasil 1,5x)
+rpg        | pakairod         | Ganti joran yang dipakai (.pakairod fiber)
+rpg        | tas              | Lihat joran dan item milikmu
+sticker    | svip             | Menu stiker favorit VIP
+tools      | acaktim          | Bagi nama jadi beberapa tim acak (.acaktim 2 andi budi cici dodi)
+tools      | afk              | Tandai dirimu sedang AFK (.afk lagi makan), bot memberi tahu yang menyebutmu
+tools      | alarm            | Pengingat yang tersimpan walau bot restart (.alarm 07:30 bangun, .alarm besok 08:00 rapat, .alarm list)
+tools      | base64           | Encode/decode base64 (.base64 enc halo / .base64 dec aGFsbw==)
+tools      | biner            | Teks ke biner dan sebaliknya (.biner halo, .biner hex halo)
+tools      | catat            | Catatan pribadi (.catat beli bensin | .catat list | .catat hapus 1)
+tools      | cicilan          | Perkiraan cicilan (.cicilan 20000000 20 24 8) = harga, DP %, tenor bulan, bunga % per tahun
+tools      | del              | Hapus pesan bot (reply pesannya). Di grup, bot admin bisa hapus pesan orang lain
+tools      | diskon           | Hitung diskon & PPN (.diskon 150000 20) atau (.diskon 150000 20 11)
+tools      | event            | Hitung mundur acara pribadi (.event tambah Comifuro 20-12-2026)
+tools      | fancy            | Ubah teks ke 10 gaya huruf unik (.fancy halo, .fancy 3 halo)
+tools      | font             | Sama seperti .fancy
+tools      | habit            | Pelacak kebiasaan harian dengan streak (.habit tambah olahraga, .habit selesai olahraga)
+tools      | hijriah          | Tanggal Hijriah (.hijriah atau .hijriah 17-08-2026)
+tools      | hitung           | Kalkulator (.hitung 12*5+3)
+tools      | ingatkan         | Pengingat (.ingatkan 10m minum obat), d=detik m=menit j=jam, maks 6 jam
+tools      | jadwal           | Jadwal mingguan anime atau kegiatan dengan pengingat (.jadwal tambah senin 23:00 Frieren)
+tools      | jamdunia         | Jam di kota lain dan selisihnya dengan WIB (.jamdunia tokyo)
+tools      | kalender         | Kalender bulanan (.kalender, .kalender 12, .kalender 12 2026)
+tools      | kas              | Buku kas pribadi (.kas masuk 50rb gaji, .kas keluar 20rb makan, .kas)
+tools      | konversi         | Konversi satuan (.konversi 10 km mil), panjang/berat/volume
+tools      | marathon         | Hitung durasi maraton anime (.marathon 500 24 4)
+tools      | morse            | Teks jadi sandi morse dan sebaliknya (.morse halo)
+tools      | nabung           | Pelacak tabungan (.nabung target 5jt beli figure, .nabung 200rb)
+tools      | nota             | Buat nota (.nota Budi | figure 2x150rb | poster 20rb | diskon 10%)
+tools      | password         | Buat password acak (.password 16), panjang 8-32
+tools      | patungan         | Hitung patungan (.patungan 150rb 4 11), persen = pajak atau servis
+tools      | persen           | Hitung persen (.persen 20% 150, .persen 30 150, .persen 150 +20%)
+tools      | qr               | Buat kode QR dari teks atau link (.qr https://contoh.com)
+tools      | stikertunggu     | Stiker otomatis saat bot minta tunggu (.stikertunggu tambah/list/hapus/on/off)
+tools      | terbilang        | Angka jadi tulisan (.terbilang 1500000)
+tools      | todo             | Daftar tugas pribadi (.todo beli bensin, .todo list, .todo selesai 1)
+tools      | upsw             | Upload status WhatsApp dari nomor bot, di grup atau PM (.upsw teks, atau kirim/reply gambar/video)
+tools      | waktu            | Jam & tanggal sekarang (.waktu wib / wita / wit)
+tools      | warna            | Contoh warna dan kodenya (.warna ff5733, .warna biru, .warna acak)
+tools      | watchlist        | Catatan progres nonton anime (.watchlist tambah Frieren 28, .watchlist next 1)
+tools      | weton            | Hari, pasaran Jawa, dan neptu (.weton 17-08-1945)
+tools      | zodiak           | Cari zodiak dari tanggal lahir (.zodiak 17-08)
+vip        | beli             | Beli barang di shop (.beli trial, .beli vip7, .beli fiber)
+vip        | shop             | Toko VIP dan joran (.shop, lalu beli dengan .beli <kode>)
+vip        | vip              | Cek status VIP dan keuntungannya
+vip        | vipbonus         | Klaim bonus poin VIP (50-100 poin, tiap 12 jam)

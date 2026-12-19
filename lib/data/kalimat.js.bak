@@ -1,0 +1,23 @@
+// Semua huruf kecil dan tanpa tanda baca supaya adil
+export const kalimat = [
+  'ban motor yang bagus bikin perjalanan makin nyaman',
+  'pelan pelan asal selamat sampai tujuan',
+  'kucing oren tidur di atas knalpot',
+  'ayo main bareng sampai lupa waktu',
+  'kopi hitam tanpa gula teman begadang',
+  'hari senin selalu datang terlalu cepat',
+  'bot ini siap melayani semua anggota grup',
+  'jangan lupa pakai helm saat berkendara',
+  'tukang tambal ban selalu punya cerita',
+  'siapa cepat dia dapat poin',
+  'langit sore terlihat indah dari atas motor',
+  'nasi goreng tengah malam rasanya paling enak',
+  'sabar adalah kunci menunggu lampu hijau',
+  'bensin habis di tengah jalan itu mimpi buruk',
+  'semangat terus walaupun hujan deras',
+  'motor bersih hati tenang',
+  'ketik secepat kilat tanpa salah satu huruf',
+  'main game boleh asal tidak lupa makan',
+  'persahabatan itu seperti ban yang saling menguatkan',
+  'hidup itu seperti jalan kadang lurus kadang berlubang',
+]

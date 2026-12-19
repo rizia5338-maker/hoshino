@@ -1,0 +1,13 @@
+node_modules/
+session/
+session-*/
+.env
+db.json
+data/apikey.json
+skor.json
+backup-*
+*.bak.txt
+*.log
+*-player-script.js
+tes.png
+media/tebak/
